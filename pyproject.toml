@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poseform-ai"
+version = "1.0.0"
+description = "Exercise form analysis from COCO-17 pose keypoints: joint angles, rep counting via a hysteresis state machine (squat + push-up), form-fault detection (knee valgus proxy, trunk lean, depth, tempo, hip sag), per-rep scoring, JSON + Markdown reports. Pure Python stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "computer-vision",
+    "pose-estimation",
+    "yolo-pose",
+    "mediapipe",
+    "fitness",
+    "health-tech",
+    "python",
+]
+# The analyser itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10"]
+
+[project.scripts]
+poseform = "poseform.cli:main"
+
+[tool.setuptools]
+packages = ["poseform"]
