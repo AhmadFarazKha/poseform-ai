@@ -1,0 +1,184 @@
+{
+  "sample": "synthetic seeded keypoint sessions (poseform/sample.py): 8 designed squat attempts + 6 designed push-up attempts, clean and faulty reps by design",
+  "squat": {
+    "frames": 857,
+    "duration_s": 28.53,
+    "full_reps": 7,
+    "partial_reps": 1,
+    "mean_score": 91.9,
+    "best_score": 100.0,
+    "worst_score": 80.0,
+    "mean_rom_deg": 89.8,
+    "mean_tempo_s": 1.6,
+    "verdict": "EXCELLENT",
+    "fault_counts": {
+      "insufficient_depth": 1,
+      "knee_valgus": 1,
+      "excessive_trunk_lean": 1,
+      "tempo_too_fast": 1
+    },
+    "per_rep": [
+      {
+        "rep": 1,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 67.7,
+        "rom_deg": 97.4,
+        "duration_s": 1.77,
+        "faults": []
+      },
+      {
+        "rep": 2,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 70.0,
+        "rom_deg": 94.9,
+        "duration_s": 1.83,
+        "faults": []
+      },
+      {
+        "rep": 3,
+        "score": 84.5,
+        "grade": "B",
+        "deepest_angle_deg": 121.6,
+        "rom_deg": 42.1,
+        "duration_s": 1.33,
+        "faults": [
+          "insufficient_depth"
+        ]
+      },
+      {
+        "rep": 4,
+        "score": 80.0,
+        "grade": "B",
+        "deepest_angle_deg": 68.5,
+        "rom_deg": 95.8,
+        "duration_s": 1.8,
+        "faults": [
+          "knee_valgus"
+        ]
+      },
+      {
+        "rep": 5,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 69.2,
+        "rom_deg": 95.5,
+        "duration_s": 1.77,
+        "faults": []
+      },
+      {
+        "rep": 6,
+        "score": 85.9,
+        "grade": "B",
+        "deepest_angle_deg": 67.7,
+        "rom_deg": 98.4,
+        "duration_s": 1.63,
+        "faults": [
+          "excessive_trunk_lean"
+        ]
+      },
+      {
+        "rep": 7,
+        "score": 85.1,
+        "grade": "B",
+        "deepest_angle_deg": 71.7,
+        "rom_deg": 98.1,
+        "duration_s": 0.77,
+        "faults": [
+          "tempo_too_fast"
+        ]
+      },
+      {
+        "rep": 8,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 67.9,
+        "rom_deg": 95.9,
+        "duration_s": 1.93,
+        "faults": []
+      }
+    ]
+  },
+  "pushup": {
+    "frames": 602,
+    "duration_s": 20.03,
+    "full_reps": 5,
+    "partial_reps": 1,
+    "mean_score": 90.9,
+    "best_score": 100.0,
+    "worst_score": 72.1,
+    "mean_rom_deg": 69.5,
+    "mean_tempo_s": 1.23,
+    "verdict": "EXCELLENT",
+    "fault_counts": {
+      "insufficient_depth": 1,
+      "hip_sag": 1,
+      "tempo_too_fast": 1
+    },
+    "per_rep": [
+      {
+        "rep": 1,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 82.0,
+        "rom_deg": 79.7,
+        "duration_s": 1.43,
+        "faults": []
+      },
+      {
+        "rep": 2,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 84.6,
+        "rom_deg": 77.2,
+        "duration_s": 1.5,
+        "faults": []
+      },
+      {
+        "rep": 3,
+        "score": 72.1,
+        "grade": "C",
+        "deepest_angle_deg": 137.8,
+        "rom_deg": 22.5,
+        "duration_s": 0.9,
+        "faults": [
+          "insufficient_depth"
+        ]
+      },
+      {
+        "rep": 4,
+        "score": 84.3,
+        "grade": "B",
+        "deepest_angle_deg": 81.8,
+        "rom_deg": 79.7,
+        "duration_s": 1.43,
+        "faults": [
+          "hip_sag"
+        ]
+      },
+      {
+        "rep": 5,
+        "score": 89.2,
+        "grade": "B",
+        "deepest_angle_deg": 87.6,
+        "rom_deg": 78.0,
+        "duration_s": 0.63,
+        "faults": [
+          "tempo_too_fast"
+        ]
+      },
+      {
+        "rep": 6,
+        "score": 100.0,
+        "grade": "A",
+        "deepest_angle_deg": 81.9,
+        "rom_deg": 79.6,
+        "duration_s": 1.5,
+        "faults": []
+      }
+    ]
+  },
+  "analysis_runtime_ms_both_sessions": 82.1,
+  "runtime_dependencies": 0
+}
